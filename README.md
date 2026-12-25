@@ -1,6 +1,6 @@
 # Hi, I'm HaziimAhmed
 
-I'm building AI-Collector, a workspace of marketing tools that runs on your own computer. I build it with AI coding assistants, and I'm learning how to make AI agents useful while keeping a person in control.
+I'm building AI-Collector: marketing tools that run on your own computer, and a multi-agent research engine that is still in development. I build with AI coding assistants, and my focus is making AI agents useful while keeping a person in control.
 
 ## What I'm building
 
@@ -13,12 +13,16 @@ I'm building AI-Collector, a workspace of marketing tools that runs on your own 
 | Audience brief | Working | Helps you describe a business and a campaign, and saves the brief only when you choose |
 | Research engine | In development | Previews and rehearses a team of AI research agents with invented answers. Live AI calls stay locked until its security tests pass |
 
-## Technical interests
+## Focus areas
 
-- **AI agents with limits:** human approval before a run, and caps on cost, time and searches
-- **AI safety in practice:** testing against prompt injection and unwanted network access
-- **Marketing technology:** ad reporting, audience research and Arabic content
-- **Developer tools:** Claude Code, agent skills and the Model Context Protocol
+| Area | Where to see it |
+| --- | --- |
+| AI agents and multi-agent systems | [Ten agent roles](https://github.com/HaziimAhmed/AI-Collector-release/tree/public-release/docs/foundation/agents) and the [workflow](https://github.com/HaziimAhmed/AI-Collector-release/blob/public-release/docs/foundation/workflow.md) that decides what each one receives, including agents that challenge and verify the others |
+| AI engineering | [Hard limits](https://github.com/HaziimAhmed/AI-Collector-release/blob/public-release/engine/limits.mjs) on cost, time and searches, and an [approval step](https://github.com/HaziimAhmed/AI-Collector-release/blob/public-release/engine/approval.mjs) that a person must type |
+| Security testing | [Prompt injection tests](https://github.com/HaziimAhmed/AI-Collector-release/blob/public-release/tests/injection.test.mjs) and [outbound data tests](https://github.com/HaziimAhmed/AI-Collector-release/blob/public-release/tests/outbound.test.mjs) |
+| Automation and integrations | An [adapter for Claude Code](https://github.com/HaziimAhmed/AI-Collector-release/blob/public-release/engine/adapters/claude-code.mjs), written but not yet tested with real calls |
+| Software engineering | [Automated tests](https://github.com/HaziimAhmed/AI-Collector-release/tree/public-release/tests) using only Node.js, with no extra packages |
+| Developer tools | Studying Claude Code, agent skills and the Model Context Protocol through the projects below |
 
 ## Open source
 
