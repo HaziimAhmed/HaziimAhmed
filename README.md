@@ -22,7 +22,13 @@ I'm building AI-Collector: marketing tools that run on your own computer, and a 
 | Security testing | [Prompt injection tests](https://github.com/HaziimAhmed/AI-Collector-release/blob/public-release/tests/injection.test.mjs) and [outbound data tests](https://github.com/HaziimAhmed/AI-Collector-release/blob/public-release/tests/outbound.test.mjs) |
 | Automation and integrations | An [adapter for Claude Code](https://github.com/HaziimAhmed/AI-Collector-release/blob/public-release/engine/adapters/claude-code.mjs), written but not yet tested with real calls |
 | Software engineering | [Automated tests](https://github.com/HaziimAhmed/AI-Collector-release/tree/public-release/tests) using only Node.js, with no extra packages |
-| Developer tools | Studying Claude Code, agent skills and the Model Context Protocol through the projects below |
+
+## Tools and technology
+
+| How | What |
+| --- | --- |
+| Building with | JavaScript, Node.js, Git and GitHub, Claude Code |
+| Studying | AI agent design, agent skills, the Model Context Protocol, prompt engineering, browser automation |
 
 ## Open source
 
@@ -33,12 +39,12 @@ I haven't contributed to other projects yet. The forks on this account are unmod
 
 | Area | Projects |
 | --- | --- |
-| AI agents and automation | [claude-code](https://github.com/anthropics/claude-code), [claude-plugins-official](https://github.com/anthropics/claude-plugins-official), [skills](https://github.com/anthropics/skills), [superpowers](https://github.com/obra/superpowers), [Agent-Reach](https://github.com/Panniantong/Agent-Reach), [claude-octopus](https://github.com/nyldn/claude-octopus), [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness), [launch-your-agent](https://github.com/anthropics/launch-your-agent) |
-| Model Context Protocol | [servers](https://github.com/modelcontextprotocol/servers), [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) |
-| AI and machine learning | [claude-cookbooks](https://github.com/anthropics/claude-cookbooks), [prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) |
-| Software engineering and developer tools | [playwright](https://github.com/microsoft/playwright), [graphify](https://github.com/Graphify-Labs/graphify) |
-| Marketing technology and creative media | [remotion](https://github.com/remotion-dev/remotion), [Wan2.2](https://github.com/Wan-Video/Wan2.2), [awesome-ai-design](https://github.com/jangtrinh/awesome-ai-design), [agents-video-editing-skills](https://github.com/iamaanahmad/agents-video-editing-skills), [awesome-agent-video-skills](https://github.com/clonn/awesome-agent-video-skills) |
-| Business and financial technology | [financial-services](https://github.com/anthropics/financial-services), [knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) |
+| AI and machine learning | [claude-cookbooks](https://github.com/anthropics/claude-cookbooks), [prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial), [Wan2.2](https://github.com/Wan-Video/Wan2.2) |
+| AI agents and automation | [superpowers](https://github.com/obra/superpowers), [skills](https://github.com/anthropics/skills), [claude-octopus](https://github.com/nyldn/claude-octopus), [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness), [Agent-Reach](https://github.com/Panniantong/Agent-Reach), [launch-your-agent](https://github.com/anthropics/launch-your-agent) |
+| Developer tools | [claude-code](https://github.com/anthropics/claude-code), [claude-plugins-official](https://github.com/anthropics/claude-plugins-official), [graphify](https://github.com/Graphify-Labs/graphify) |
+| Model Context Protocol and integrations | [servers](https://github.com/modelcontextprotocol/servers), [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) |
+| Marketing, creative media and business | [awesome-ai-design](https://github.com/jangtrinh/awesome-ai-design), [agents-video-editing-skills](https://github.com/iamaanahmad/agents-video-editing-skills), [awesome-agent-video-skills](https://github.com/clonn/awesome-agent-video-skills), [knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins), [financial-services](https://github.com/anthropics/financial-services) |
+| Web development | [playwright](https://github.com/microsoft/playwright), [remotion](https://github.com/remotion-dev/remotion) |
 | Research and experiments | [claude-code-playground](https://github.com/anthropics/claude-code-playground), [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills), [i-have-adhd](https://github.com/ayghri/i-have-adhd) |
 
 </details>
