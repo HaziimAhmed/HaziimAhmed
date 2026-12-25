@@ -10,7 +10,7 @@ I explore how AI agents and automation can be put to work in software, marketing
 
 ## What I'm studying
 
-The other repositories on this account are forks: copies of open-source projects that I keep for learning and reference. All credit goes to their original authors, linked below.
+Most other repositories on this account are forks: copies of open-source projects that I keep for learning and reference. All credit goes to their original authors, linked below.
 
 | Area | Projects |
 | --- | --- |
