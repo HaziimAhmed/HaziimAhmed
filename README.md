@@ -40,11 +40,12 @@ I haven't contributed to other projects yet. The forks on this account are unmod
 | Area | Projects |
 | --- | --- |
 | AI and machine learning | [claude-cookbooks](https://github.com/anthropics/claude-cookbooks), [prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial), [Wan2.2](https://github.com/Wan-Video/Wan2.2) |
-| AI agents and automation | [superpowers](https://github.com/obra/superpowers), [skills](https://github.com/anthropics/skills), [claude-octopus](https://github.com/nyldn/claude-octopus), [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness), [Agent-Reach](https://github.com/Panniantong/Agent-Reach), [launch-your-agent](https://github.com/anthropics/launch-your-agent) |
+| AI agents and automation | [superpowers](https://github.com/obra/superpowers), [skills](https://github.com/anthropics/skills), [claude-octopus](https://github.com/nyldn/claude-octopus), [Agent-Reach](https://github.com/Panniantong/Agent-Reach), [launch-your-agent](https://github.com/anthropics/launch-your-agent) |
 | Developer tools | [claude-code](https://github.com/anthropics/claude-code), [claude-plugins-official](https://github.com/anthropics/claude-plugins-official), [graphify](https://github.com/Graphify-Labs/graphify) |
 | Model Context Protocol and integrations | [servers](https://github.com/modelcontextprotocol/servers), [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) |
 | Marketing, creative media and business | [awesome-ai-design](https://github.com/jangtrinh/awesome-ai-design), [agents-video-editing-skills](https://github.com/iamaanahmad/agents-video-editing-skills), [awesome-agent-video-skills](https://github.com/clonn/awesome-agent-video-skills), [knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins), [financial-services](https://github.com/anthropics/financial-services) |
-| Web development | [playwright](https://github.com/microsoft/playwright), [remotion](https://github.com/remotion-dev/remotion) |
+| Web development | [playwright](https://github.com/microsoft/playwright) |
 | Research and experiments | [claude-code-playground](https://github.com/anthropics/claude-code-playground), [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills), [i-have-adhd](https://github.com/ayghri/i-have-adhd) |
+| Archived, for reference | [remotion](https://github.com/remotion-dev/remotion), [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) |
 
 </details>
